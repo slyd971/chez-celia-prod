@@ -7,6 +7,7 @@ import { Universe } from "@/components/Universe";
 import { Videos } from "@/components/Videos";
 import { Brands } from "@/components/Brands";
 import { YoutubeProject } from "@/components/YoutubeProject";
+import { youtube } from "@/content/celia";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
 import { Glitter } from "@/components/Glitter";
@@ -24,7 +25,7 @@ export default function Home() {
         <Universe />
         <Videos />
         <Brands />
-        <YoutubeProject />
+        {youtube.visible && <YoutubeProject />}
         <Contact />
       </main>
       <Footer />

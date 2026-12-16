@@ -246,6 +246,9 @@ export const brands = {
 // La vidéo est en paysage (16:9) : elle est affichée dans son ratio d'origine,
 // sans recadrage.
 export const youtube = {
+  // false = bloc « Projet YouTube » masqué (section + lien du menu).
+  // Le lien vers la chaîne reste dans le bandeau réseaux sociaux.
+  visible: false,
   eyebrow: "Projet YouTube",
   // Texte fourni par Célia (25/09/2026), sans mention de l'âge
   title: "Beauty Maxing",
@@ -291,7 +294,7 @@ export const navLinks = [
   { label: "Bio", href: "#bio" },
   { label: "Univers", href: "#univers" },
   { label: "Vidéos", href: "#videos" },
-  { label: "YouTube", href: "#youtube" },
+  ...(youtube.visible ? [{ label: "YouTube", href: "#youtube" }] : []),
   { label: "Contact", href: "#contact" },
 ];
 
