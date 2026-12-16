@@ -225,6 +225,71 @@ export const videos = {
   },
 };
 
+// Section « Événementiel ». Les 3 événements phares ont un visuel au format
+// 4:5 (`video` facultatif : lue en boucle, sans son, quand elle est à l'écran ;
+// `poster` sert d'image fixe). Les autres événements sont listés en texte.
+export const events = {
+  eyebrow: "Événementiel",
+  title: "Conceptrice d'événements & direction artistique",
+  intro:
+    "Je crée des soirées qui ont une identité : un nom, une ambiance, un public. Des concepts pensés pour remplir une salle et faire revenir les gens.",
+  featuredTitle: "Mes événements",
+  featured: [
+    {
+      name: "Afrogroovers",
+      facts: ["8 éditions", "De 200 à 1 000 personnes", "Sold out"],
+      note: "",
+      video: "/videos/evenement-afrogroovers.mp4",
+      poster: "/images/evenements/afrogroovers.webp",
+      alt: "Vidéo promotionnelle de la soirée Afrogroovers",
+      sound: true,
+    },
+    {
+      name: "AFMOD – African Fashion Mob",
+      facts: ["2 éditions", "De 600 à 1 000 personnes"],
+      note: "J'ai participé à la création des idées.",
+      video: "",
+      poster: "/images/evenements/afmod.webp",
+      alt: "Affiche African Fashion Mob, The Lounge Edition, avec Célia en couverture",
+      sound: false,
+    },
+    {
+      name: "L'Appart",
+      facts: ["RnB, hip-hop & rap", "Paris", "200 personnes"],
+      note: "",
+      video: "/videos/evenement-lappart.mp4",
+      poster: "/images/evenements/lappart.webp",
+      alt: "Flyer animé de la soirée L'Appart, édition 01",
+      sound: false,
+    },
+  ],
+  others: [
+    {
+      name: "Love Mystery chez Mama Kossa",
+      text: "Un speed dating où chacun doit découvrir le secret de l'autre.",
+      facts: ["40 personnes", "Sold out"],
+    },
+    {
+      name: "Comedy Club chez Mama Kossa",
+      text: "",
+      facts: [] as string[],
+    },
+  ],
+  offerTitle: "Ce que je propose",
+  offer: [
+    { label: "Concept", text: "Le nom, le thème, le public visé et le déroulé de la soirée." },
+    { label: "Direction artistique", text: "L'ambiance, les couleurs, la musique, la déco et le dress code." },
+    { label: "Brief graphiste & plan de com'", text: "Les affiches, puis les posts, stories et reels de J-15 au lendemain." },
+    { label: "Programmation", text: "Je trouve les DJ, artistes et humoristes, je négocie leur cachet et j'écris la feuille de route." },
+    { label: "Formats récurrents", text: "Un rendez-vous qui revient, sur plusieurs dates." },
+    { label: "Accompagnement réseaux", text: "Une ligne éditoriale et un planning d'un mois pour votre Instagram." },
+  ],
+  audienceTitle: "Pour qui",
+  audience: ["Restaurants", "Bars", "Rooftops", "Clubs", "Marques", "Festivals"],
+  pricing: "Tarifs sur demande, avec une offre spéciale pour la première soirée.",
+  cta: { label: "Parlons de votre soirée", href: "#contact" },
+};
+
 // Section « Elles m'ont fait confiance ». Si `items` est vide, la section est
 // masquée. Exemple d'item :
 //   { name: "Mixa", logo: "/images/marques/mixa.webp", width: 445, height: 200 }
@@ -294,6 +359,7 @@ export const navLinks = [
   { label: "Bio", href: "#bio" },
   { label: "Univers", href: "#univers" },
   { label: "Vidéos", href: "#videos" },
+  { label: "Événements", href: "#evenements" },
   ...(youtube.visible ? [{ label: "YouTube", href: "#youtube" }] : []),
   { label: "Contact", href: "#contact" },
 ];

@@ -6,6 +6,7 @@ import { Bio } from "@/components/Bio";
 import { Universe } from "@/components/Universe";
 import { Videos } from "@/components/Videos";
 import { Brands } from "@/components/Brands";
+import { Events } from "@/components/Events";
 import { YoutubeProject } from "@/components/YoutubeProject";
 import { youtube } from "@/content/celia";
 import { Contact } from "@/components/Contact";
@@ -25,6 +26,7 @@ export default function Home() {
         <Universe />
         <Videos />
         <Brands />
+        <Events />
         {youtube.visible && <YoutubeProject />}
         <Contact />
       </main>

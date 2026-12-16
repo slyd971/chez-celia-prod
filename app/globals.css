@@ -697,6 +697,144 @@ section { position: relative; padding: clamp(4rem, 9vw, 7.5rem) var(--gutter); }
   .brand-item { height: 6.5rem; }
 }
 
+/* ---------- Événementiel ----------
+   Visuels 4:5 à angles droits avec le filet rose décalé des photos, chiffres
+   clés séparés par des filets, offre au format « index » des compétences. */
+.events-label { margin-bottom: 1.8rem; }
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(2rem, 4vw, 3.5rem);
+}
+.event-card { display: flex; flex-direction: column; }
+.event-media {
+  position: relative;
+  isolation: isolate;
+  margin: 0 12px 12px 0;
+  aspect-ratio: 4 / 5;
+  min-height: 0;
+  background: #000;
+}
+.event-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translate(12px, 12px);
+  border: 1px solid var(--pink);
+  z-index: -1;
+  transition: transform 0.3s ease;
+}
+.event-card:hover .event-media::after { transform: translate(7px, 7px); }
+.event-media img,
+.event-media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.event-name {
+  margin: 1.6rem 0 1rem;
+  font-size: clamp(1.6rem, 2.4vw, 2rem);
+  font-weight: 600;
+  line-height: 1.1;
+  color: var(--ink);
+}
+/* Chiffres clés : fiche à filets horizontaux */
+.event-facts { border-bottom: 1px solid var(--line); }
+.event-facts li {
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--pink);
+  line-height: 1.5;
+}
+.event-note { margin: 0.9rem 0 0; font-size: 0.95rem; line-height: 1.7; color: var(--muted); }
+
+.events-others {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin: clamp(3rem, 6vw, 4.5rem) 0 clamp(4rem, 9vw, 6rem);
+  border-top: 1px solid var(--line);
+}
+.events-others > li {
+  padding: 1.6rem clamp(1.25rem, 3vw, 2.5rem) 0;
+  border-left: 1px solid var(--line);
+}
+.events-others > li:first-child { padding-left: 0; border-left: 0; }
+.event-other-name {
+  margin: 0 0 0.6rem;
+  font-size: clamp(1.4rem, 2.2vw, 1.75rem);
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.15;
+  color: var(--ink);
+}
+.event-other-text { margin: 0 0 0.8rem; color: var(--ink-soft); line-height: 1.7; max-width: 26rem; }
+
+.events-offer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(2.5rem, 5vw, 3.5rem) clamp(1.5rem, 4vw, 3.5rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.events-footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: end;
+  margin-top: clamp(4rem, 9vw, 6rem);
+  padding-top: clamp(2rem, 4vw, 3rem);
+  border-top: 1px solid var(--line-strong);
+}
+.events-audience { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.2rem; }
+.events-audience li {
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--line-strong);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ink);
+}
+.events-pricing p {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+@media (max-width: 980px) {
+  .events-offer { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 820px) {
+  /* Événements phares : carrousel horizontal, comme les vidéos */
+  .events-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 1.25rem;
+    margin: 0 calc(-1 * var(--gutter));
+    padding: 1px var(--gutter) 0.6rem;
+    scroll-padding-inline: var(--gutter);
+  }
+  .events-grid::-webkit-scrollbar { display: none; }
+  .event-card { flex: 0 0 68%; scroll-snap-align: start; }
+  .events-footer { grid-template-columns: 1fr; align-items: start; }
+}
+@media (max-width: 640px) {
+  .event-card { flex-basis: 80%; }
+  .events-others { grid-template-columns: 1fr; border-top: 0; }
+  .events-others > li,
+  .events-others > li:first-child { padding: 0.1rem 0 0.1rem 1rem; border-left: 2px solid var(--pink); }
+  .events-others > li + li { margin-top: 1.4rem; }
+  .events-offer { grid-template-columns: 1fr; gap: 2rem; }
+}
+
 /* ---------- Projet YouTube (vidéo paysage 16:9, sans recadrage) ---------- */
 
 .youtube-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(2.5rem, 6vw, 4.5rem); align-items: center; }
