@@ -9,7 +9,7 @@
 export const brand = {
   name: "Chez Célia Prod",
   handle: "@celia.sans.filtre",
-  tagline: "Créatrice UGC · Consultante en stratégie digitale",
+  tagline: "Créatrice UGC · Créatrice d'événements · Stratégie digitale",
   // Signature affichée dans le bloc contact
   signature: [
     "Consultante en stratégie digitale",
@@ -22,13 +22,13 @@ export const seo = {
   // Portrait (JPEG) utilisé dans l'image de partage générée (app/og-image.jpg)
   shareImagePhoto: "/images/celia-og.jpg",
   // ≤ 60 caractères (affiché en entier dans Google)
-  title: "Chez Célia Prod · Créatrice UGC & stratégie digitale",
+  title: "Chez Célia Prod · UGC, événements & stratégie digitale",
   // ≤ 160 caractères (au-delà, Google tronque)
   description:
-    "Presskit de Célia, créatrice UGC et consultante en stratégie digitale : vidéos authentiques, chiffres clés et contact pour vos collaborations de marque.",
+    "Presskit de Célia, créatrice UGC et d'événements, consultante en stratégie digitale : vidéos, soirées, chiffres clés et contact pour vos collaborations.",
   // Texte plus long pour les aperçus de partage (Open Graph / réseaux)
   shareDescription:
-    "Célia (@celia.sans.filtre) crée des contenus UGC authentiques pour capter l'attention, engager votre audience et marquer les esprits. Presskit, vidéos et contact.",
+    "Célia (@celia.sans.filtre) crée des contenus UGC authentiques et des soirées qui ont une identité (Afrogroovers, African Fashion Mob, L'Appart). Presskit, vidéos, événements et contact.",
   keywords: [
     "Chez Célia Prod",
     "chezceliaprod",
@@ -42,6 +42,12 @@ export const seo = {
     "stratégie digitale",
     "consultante stratégie digitale",
     "création d'expériences",
+    "créatrice d'événements",
+    "conceptrice d'événements",
+    "direction artistique événementielle",
+    "organisation de soirées Paris",
+    "Afrogroovers",
+    "African Fashion Mob",
     "presskit",
     "collaboration de marque",
   ],
@@ -49,7 +55,7 @@ export const seo = {
   person: {
     givenName: "Célia",
     name: "Célia",
-    jobTitle: "Créatrice UGC & consultante en stratégie digitale",
+    jobTitle: "Créatrice UGC, créatrice d'événements & consultante en stratégie digitale",
   },
 };
 
