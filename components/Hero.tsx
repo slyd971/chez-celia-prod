@@ -94,7 +94,15 @@ export function Hero() {
       <div className="hero-scrim" />
 
       <div className="hero-head">
-        <p className="hero-eyebrow">{hero.eyebrow}</p>
+        <p className="hero-eyebrow">
+          {/* Chaque intitulé reste sur une ligne : le retour se fait entre deux « · » */}
+          {hero.eyebrow.split(" · ").map((part, i) => (
+            <span key={part}>
+              {i > 0 && " · "}
+              <span className="nowrap">{part}</span>
+            </span>
+          ))}
+        </p>
         <h1 className="display hero-title">
           <Sparkle className="hero-spark hero-spark-1" />
           {brand.name}

@@ -81,7 +81,7 @@ export const contactInfo = {
 export const hero = {
   video: "/videos/celia-hero.mp4",
   poster: "/images/hero-poster.webp",
-  eyebrow: "Créatrice UGC · Stratégie digitale",
+  eyebrow: "Créatrice UGC · Créatrice d'événements · Stratégie digitale",
   punchline: "Des contenus authentiques pour capter l'attention et marquer les esprits.",
   ctas: [
     { label: "Me contacter", href: "#contact", variant: "primary" },
