@@ -193,6 +193,31 @@ export const videos = {
       poster: "/images/poster-la-mif.webp",
       caption: "Célia pour La Mif'",
     },
+    {
+      src: "/videos/celia-pour-peggy-sage.mp4",
+      poster: "/images/poster-peggy-sage.webp",
+      caption: "Célia pour Peggy Sage",
+    },
+    {
+      src: "/videos/celia-pour-moneybounce.mp4",
+      poster: "/images/poster-moneybounce.webp",
+      caption: "Célia pour Moneybounce",
+    },
+    {
+      src: "/videos/celia-resto-afro-vegan.mp4",
+      poster: "/images/poster-resto-afro-vegan.webp",
+      caption: "Bon plan resto afro-vegan",
+    },
+    {
+      src: "/videos/celia-appli-rencontre.mp4",
+      poster: "/images/poster-appli-rencontre.webp",
+      caption: "Célia pour une appli de rencontre",
+    },
+    {
+      src: "/videos/celia-lifestyle-running.mp4",
+      poster: "/images/poster-lifestyle-running.webp",
+      caption: "Lifestyle & running",
+    },
   ],
   cta: {
     label: "Voir plus de vidéos sur Instagram",
