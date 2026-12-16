@@ -189,9 +189,9 @@ export const videos = {
       caption: "Célia pour Afrogroovers",
     },
     {
-      src: "/videos/celia-pour-la-mif.mp4",
-      poster: "/images/poster-la-mif.webp",
-      caption: "Célia pour La Mif'",
+      src: "/videos/celia-pour-sefia.mp4",
+      poster: "/images/poster-sefia.webp",
+      caption: "Célia pour Séfia",
     },
     {
       src: "/videos/celia-pour-peggy-sage.mp4",

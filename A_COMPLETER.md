@@ -20,7 +20,7 @@ HTML généré (`out/`).
 - **KPIs** : calculés à partir des 4 captures « Quelques résultats » du portfolio
   chezceliaprod.fr : 1 150 498 + 495 665 + 105 K + 64 K vues ≈ **1,8 M+**, meilleur
   Reel **1,15 M**, j'aime 18 K + 7,1 K + 3,1 K + 1,2 K ≈ **29 K+**. À confirmer.
-- **Légendes des vidéos** : « Célia pour Afroboat / Afrogroovers / La Mif' »
+- **Légendes des vidéos** : « Célia pour Afroboat / Afrogroovers / Séfia »
   (déduites des noms de fichiers).
 
 ## 3. Médias (optionnel)
